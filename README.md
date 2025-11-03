@@ -1,4 +1,4 @@
-Economic Growth vs Employment Interactive Dashboard
+# Economic Growth vs Employment Interactive Dashboard
 🎯 Project Title
 
 Economic Growth vs Employment — Interactive Dashboard
